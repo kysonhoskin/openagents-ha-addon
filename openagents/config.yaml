@@ -1,0 +1,38 @@
+name: OpenAgents Launcher
+version: "1.0.0"
+slug: openagents
+description: Run OpenAgents AI agents (Claude Code, Codex, Copilot, and more) 24/7 on your Home Assistant host. Pairs with the OpenAgents workspace so your agents stay online even when your laptop is closed.
+url: https://openagents.org
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: false
+ports:
+  7681/tcp: 7681
+ports_description:
+  7681/tcp: Web terminal for managing agents (ttyd)
+map:
+  - type: share
+    read_only: false
+  - type: homeassistant_config
+    read_only: true
+options:
+  pairing_code: ""
+  openai_api_key: ""
+  anthropic_api_key: ""
+  gemini_api_key: ""
+  grok_api_key: ""
+  web_terminal_password: "changeme"
+schema:
+  pairing_code: "str?"
+  openai_api_key: "password?"
+  anthropic_api_key: "password?"
+  gemini_api_key: "password?"
+  grok_api_key: "password?"
+  web_terminal_password: "password"
+ingress: true
+ingress_port: 7681
+panel_icon: mdi:robot
+panel_title: OpenAgents
