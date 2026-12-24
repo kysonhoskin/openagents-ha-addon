@@ -1,5 +1,5 @@
 name: OpenAgents Launcher
-version: "1.0.1"
+version: "1.0.2"
 slug: openagents
 description: Run OpenAgents AI agents (Claude Code, Codex, Copilot, and more) 24/7 on your Home Assistant host. Pairs with the OpenAgents workspace so your agents stay online even when your laptop is closed.
 url: https://openagents.org
