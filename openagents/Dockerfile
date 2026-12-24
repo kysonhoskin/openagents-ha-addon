@@ -12,8 +12,8 @@ RUN apk add --no-cache \
     python3 \
     py3-pip \
     build-base \
+    ttyd \
     && npm install -g @openagents-org/agent-launcher \
-    && npm install -g ttyd \
     && mkdir -p /data /root/.openagents
 
 # Copy run script
